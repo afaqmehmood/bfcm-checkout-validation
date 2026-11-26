@@ -1,0 +1,6 @@
+packages:
+ - 'extensions/*'
+allowBuilds:
+  '@parcel/watcher': true
+  core-js: false
+  esbuild: false

@@ -1,0 +1,21 @@
+query CartValidationsGenerateRunInput {
+  cart {
+    buyerIdentity {
+      customer {
+        hasAnyTag(tags: ["bf26-dc-buyer"])
+      }
+    }
+    lines {
+      id
+      quantity
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          product {
+            hasAnyTag(tags: ["bf26-door-crasher"])
+          }
+        }
+      }
+    }
+  }
+}
